@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Cenone di Capodanno</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Spectral:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#3a111b;--deep:#260a11;--ink:#fbf1e4;--soft:#e2c4b8;--line:#74404a;--berry:#f2b84b}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.5 Spectral,Georgia,serif;overflow-x:clip;text-align:center}
+h1,h2,h3,summary{font-family:"Bodoni Moda",Didot,"Bodoni MT",Georgia,serif;font-weight:400;text-wrap:balance}
+header{min-height:100svh;display:flex;flex-direction:column;background:linear-gradient(var(--deep),var(--bg));overflow:hidden}
+header svg{display:block;width:100%;height:50svh;flex:none;overflow:visible;padding-top:12px}
+#conto{margin-top:16px;color:var(--berry)}
+#per-bimbi{margin:22px auto 0;padding:14px 18px;background:var(--ink);color:#2a0d14;border-radius:4px;max-width:420px}
+button[aria-pressed=true]{background:var(--ink);color:var(--deep)}
+.title{flex:1;display:flex;flex-direction:column;justify-content:center;padding:0 24px 32px}
+h1{font-size:clamp(46px,13vw,76px);line-height:1.02;margin:0 0 18px}
+.title p{margin:0;color:var(--soft);font-size:20px}
+main{max-width:560px;margin:auto;padding:24px 24px 56px}
+figure{margin:18px 0 30px}
+figure img{display:block;width:100%;max-width:340px;height:auto;margin:auto;border-radius:4px}
+figcaption{font-style:italic;color:var(--soft);margin-top:12px}
+.casa{font-size:21px;margin:0 0 22px;text-wrap:balance}
+.intro{font-style:italic;margin:0 0 28px}
+button{font:18px Spectral,Georgia,serif;color:var(--ink);background:none;border:1px solid var(--soft);border-radius:99px;min-height:50px;padding:8px 26px;cursor:pointer}
+#recensioni .regola{margin:0 0 26px}
+form{text-align:left;display:grid;gap:8px;background:var(--deep);padding:22px 18px;border-radius:4px}
+form label,legend{color:var(--soft);font-size:18px;padding:0}
+form input:not([type=radio]),textarea{font:18px/1.4 Spectral,Georgia,serif;width:100%;color:#2a0d14;background:var(--ink);border:0;border-radius:4px;padding:12px;margin-bottom:10px}
+fieldset{border:0;margin:0 0 10px;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+legend{margin-bottom:8px}
+fieldset input{position:absolute;opacity:0}
+fieldset span{display:grid;place-items:center;min-height:48px;border:1px solid var(--line);border-radius:4px;color:var(--ink)}
+fieldset span{cursor:pointer}
+#consiglio{grid-column:1/-1;position:relative;margin:4px 0 0;padding:12px 16px;background:var(--ink);color:#2a0d14;border-radius:4px;text-align:center}
+#consiglio::before{content:"";position:absolute;top:-7px;left:var(--x);width:14px;height:14px;background:var(--ink);transform:translateX(-50%) rotate(45deg)}
+fieldset input:checked+span{background:var(--berry);color:#2a0d14;border-color:var(--berry)}
+fieldset input:focus-visible+span{outline:2px solid var(--ink);outline-offset:3px}
+form button{justify-self:center;margin-top:6px}form button:disabled{opacity:.55}
+#esito{margin:4px 0 0;text-align:center;font-size:17px;color:var(--soft)}
+blockquote{margin:0;padding:26px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+blockquote b{display:block;font-weight:400;color:var(--berry);font-size:22px;letter-spacing:3px}
+blockquote p{margin:8px 0;white-space:pre-line}blockquote cite{color:var(--soft)}
+.scelte a{color:var(--ink);text-decoration:none;font-size:18px;border:1px solid var(--soft);border-radius:99px;min-height:50px;padding:8px 26px;display:grid;place-items:center}
+.scelte{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+section{padding-top:60px}
+h2{font-style:italic;font-size:22px;color:var(--soft);margin:0 0 10px}
+details{border-top:1px solid var(--line);padding:24px 0}
+section{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;font-size:29px;line-height:1.18}
+summary::-webkit-details-marker{display:none}
+summary span{display:block;font:italic 19px/1.45 Spectral,Georgia,serif;color:var(--soft);margin-top:10px}
+details p{margin:18px auto 0;padding:14px 18px;background:var(--ink);color:#2a0d14;border-radius:4px;max-width:420px}
+:focus-visible{outline:2px solid var(--berry);outline-offset:5px}
+footer{background:var(--deep);padding:52px 24px 64px}
+footer h2{font-size:34px;color:var(--ink);font-style:normal;margin-bottom:10px}
+footer p{max-width:440px;margin:0 auto;color:var(--soft)}
+@media(prefers-reduced-motion:no-preference){details[open] p{animation:in .35s ease-out}@keyframes in{from{opacity:0;transform:translateY(-6px)}}}
+</style>
+</head>
+<body>
+<header>
+  <svg id="fuochi" viewBox="0 0 400 290" role="img" aria-label="Fuochi d’artificio"></svg>
+  <div class="title">
+    <h1>Cenone di Capodanno</h1>
+    <p>31 dicembre 2026</p>
+    <p id="conto" role="timer" hidden></p>
+  </div>
+</header>
+<main>
+  <p class="casa">Un solo tavolo, sei coperti, più di trent’anni di lista d’attesa. Le stelle le mettete voi, in fondo alla pagina.</p>
+  <p class="intro">Toccate un piatto per sapere che cosa state per mangiare davvero.</p>
+  <div class="scelte">
+    <button id="bimbi" type="button" aria-pressed="false">Menù di Lorenzo e Paola</button>
+    <a href="#recensioni">Lascia una recensione</a>
+  </div>
+  <p id="per-bimbi" role="status" hidden>Menù dei piccoli attivo: ci sono le polpettine, e la roba da grandi è sparita. Il pandoro è rimasto.</p>
+
+  <section>
+    <h2>Gli antipasti</h2>
+    <details><summary>Mozzarelline di bufala, perle di latte<span>piccole, bianche, impossibili da contare</span></summary><p>Mozzarelline di bufala. Vanno giù in un boccone solo, quindi nessuno saprà mai quante ne avete mangiate.</p></details>
+    <details><summary>Corallina e salsiccette secche<span>due salumi, un solo destino</span></summary><p>Salame corallina e salsicce secche. Il tagliere parte pieno: come arriva in fondo al tavolo dipende da chi è seduto prima.</p></details>
+    <details><summary>Mini pizzetta bianca, essenziale<span>l’eleganza di chi non ha bisogno del pomodoro</span></summary><p>Pizzette bianche, piccole. Sembrano poche calorie. Sembrano.</p></details>
+    <details><summary>Mini pizzetta rossa, la rivale<span>pomodoro, forno, carattere</span></summary><p>Pizzette rosse, piccole. Bianca o rossa è l’unico dibattito ammesso a tavola stasera. Si può votare più volte.</p></details>
+    <details><summary>Pane scrocchiarello<span>croccante, sottile, rumoroso</span></summary><p>Pane scrocchiarello. Non si può rubare di nascosto: si sente.</p></details>
+  </section>
+  <section>
+    <h2>Il primo</h2>
+    <details><summary>Pennette al ragù, ripassate in forno<span>ragù, mozzarella filante, crosta dorata</span></summary><p>Pennette al ragù ripassate in forno con la mozzarella. Gli angoli della teglia, quelli croccanti, sono quattro. Noi siamo sei. Buona fortuna.</p></details>
+  </section>
+  <section>
+    <h2>I secondi</h2>
+    <details data-per="grandi"><summary>Polpettone, cuore di speck e scamorza<span>rustico fuori, filante dentro</span></summary><p>Polpettone con speck e scamorza. È una polpetta che ha fatto carriera.</p></details>
+    <details><summary>Polpettine profumate al sugo<span>riservate a Lorenzo e Paola</span></summary><p>Polpettine al sugo per i bimbi. Gli adulti possono chiedere un assaggio, ma decidono Lorenzo e Paola. La scarpetta è obbligatoria.</p></details>
+  </section>
+  <section>
+    <h2>I contorni</h2>
+    <details><summary>Patate al forno, pangrattato e rosmarino<span>dorate, croccanti, profumate</span></summary><p>Patate al forno. Sono un contorno solo sulla carta: di solito finiscono prima del secondo.</p></details>
+    <details><summary>Piselli e guanciale<span>l’orto e il maiale, un’amicizia di lunga data</span></summary><p>Piselli con il guanciale. Il guanciale è lì per convincere chi dice che i piselli non gli piacciono.</p></details>
+    <details><summary>Funghi champignon<span>francesi nel nome, di casa nel piatto</span></summary><p>Funghi champignon. Con lo champagne hanno in comune solo le prime sei lettere, ma stasera basta.</p></details>
+  </section>
+  <section data-per="grandi">
+    <h2>Da bere</h2>
+    <details><summary>Birra bionda, identità riservata<span>chiara, fresca, presto avrà un nome</span></summary><p>Una birra bionda. Quale, la casa lo comunicherà a breve.</p></details>
+    <details><summary>Vino rosso, a scelta dalla cantina<span>percorso libero tra le etichette di casa</span></summary><p>Rosso, e lo scegliete voi in cantina. Chi sceglie si prende la responsabilità, chi beve si prende il merito.</p></details>
+  </section>
+  <section>
+    <h2>Dolci e frutta secca</h2>
+    <details><summary>Crostatina alle visciole<span>frolla, frutto scuro, giusta acidità</span></summary><p>Crostatine con la marmellata di visciole. È frutta, quindi conta come cosa sana.</p></details>
+    <details><summary>Crostatina alla Nutella<span>un classico che non si discute</span></summary><p>Crostatine alla Nutella. Riservarne una ai bimbi è educazione. Riservarne due è prudenza.</p></details>
+    <details><summary>Pandoro, neve di zucchero a velo<span>alto, soffice, scenografico</span></summary><p>Pandoro. Il sacchetto va chiuso prima di scuoterlo: ogni anno qualcuno se ne dimentica.</p></details>
+    <details><summary>Torrone<span>il dolce che mette alla prova</span></summary><p>Torrone. La casa non rimborsa le otturazioni.</p></details>
+    <details><summary>Noci, servizio fai da te<span>la natura, il guscio, lo schiaccianoci</span></summary><p>Noci da rompere a tavola. Finché c’è una noce sul tavolo, la cena non è finita.</p></details>
+  </section>
+  <section data-per="grandi">
+    <h2>Liquori e dopo cena</h2>
+    <details><summary>Pellegrino 1880, atteso ritorno<span>passito liquoroso di Pantelleria, da confermare</span></summary><p>Il passito delle feste era finito. Pare che la chef lo abbia ricomprato: se la bottiglia è in tavola, la voce era vera.</p></details>
+    <details><summary>Rum Diplomático<span>Venezuela, sorsi lenti</span></summary><p>Rum scuro, da bere piano. Adatto ai discorsi che cominciano con «ti ricordi quella volta».</p></details>
+    <details><summary>Jefferson, amaro importante<span>agrumi ed erbe di Calabria, servito ghiacciato</span></summary><p>Amaro, direttamente dal congelatore. Dopo le pennette è un piacere, dopo il torrone è un presidio sanitario.</p></details>
+    <details><summary>Grappe, barricate e non<span>vasta selezione</span></summary><p>Ce n’è per tutti. Alle 23:59, però, bisogna ancora saper contare alla rovescia da dieci.</p></details>
+  </section>
+  <section data-per="grandi">
+    <h2>A mezzanotte</h2>
+    <details><summary>Spumante brut, il gran finale<span>bollicine per il brindisi, etichetta ancora segreta</span></summary><p>Lo spumante del brindisi. Quale sia, si scoprirà. Il tappo va puntato verso il soffitto: gli amici di trent’anni sono difficili da sostituire.</p></details>
+  </section>
+  <section>
+    <h2>Il tavolo di stasera</h2>
+    <details><summary>Salvatore, riserva di oltre trent’anni<span>amico fraterno, compare, quasi un parente</span></summary><p>Più di trent’anni di amicizia con Gianluca: ormai è un fratello. Come i vini importanti, col tempo è migliorato. E in ogni caso è troppo tardi per cambiarlo.</p></details>
+    <details><summary>Emanuela, in carta come Manuela<span>carissima amica, un nome e mezzo</span></summary><p>Si chiama Emanuela, ma Gianluca la chiama sempre Manuela. Stasera può rispondere a tutti e due i nomi, e per il bis valgono entrambi.</p></details>
+    <details><summary>Lorenzo e Paola, annate giovani<span>piccoli formati, grande carattere</span></summary><p>I più giovani del tavolo e i critici più temuti. Se un piatto piace a loro, per la chef vale più di una stella.</p></details>
+    <details><summary>Martina e Gianluca, la casa<span>lei ai fornelli, lui alla tecnologia</span></summary><p>Martina è la chef. Gianluca ha messo un QR sul televisore e sostiene di avere lavorato tutto il giorno.</p></details>
+  </section>
+  <section>
+    <h2>Il ristorante</h2>
+    <figure><img src="chef.jpg" width="660" height="824" alt="La chef sorride con un cerchietto da renna"><figcaption>La chef, ancora in divisa natalizia</figcaption></figure>
+    <details><summary>Location esclusiva, solo su invito<span>atmosfera intima, cucina a vista</span></summary><p>È casa nostra, interno 10. La prenotazione è stata accettata dopo appena trent’anni di referenze.</p></details>
+    <details><summary>Ampio parcheggio interno<span>recintato, non custodito</span></summary><p>Il parcheggiatore non c’è, quindi parcheggiate voi. La tariffa è di 2 euro, da consegnare alla chef.</p></details>
+    <details><summary>La brigata di cucina<span>una chef e cinque assaggiatori</span></summary><p>Due degli assaggiatori sono piccoli, ma sono quelli che dicono la verità.</p></details>
+    <details><summary>Guardaroba custodito<span>servizio riservato agli ospiti</span></summary><p>I cappotti vanno sul letto. Gli ospiti no, almeno fino a mezzanotte.</p></details>
+    <details><summary>Dress code, un tocco di rosso<span>la tradizione lo consiglia</span></summary><p>A Capodanno si porta qualcosa di rosso. La direzione si fida sulla parola e non chiede di vederlo.</p></details>
+  </section>
+  <section id="recensioni">
+    <h2>Recensioni</h2>
+    <p class="regola">Si accettano solo da cinque stelle. Le altre si discutono direttamente con la chef.</p>
+    <form id="modulo">
+      <label for="nome">Il vostro nome</label>
+      <input id="nome" maxlength="30" required autocomplete="off">
+      <fieldset>
+        <legend>Il voto</legend>
+        <label><input type="radio" name="voto" value="1" aria-label="1 stella"><span>1 ★</span></label>
+        <label><input type="radio" name="voto" value="2" aria-label="2 stelle"><span>2 ★</span></label>
+        <label><input type="radio" name="voto" value="3" aria-label="3 stelle"><span>3 ★</span></label>
+        <label><input type="radio" name="voto" value="4" aria-label="4 stelle"><span>4 ★</span></label>
+        <label><input type="radio" name="voto" value="5" aria-label="5 stelle" checked><span>5 ★</span></label>
+        <p id="consiglio" role="status" hidden></p>
+      </fieldset>
+      <label for="testo">La recensione</label>
+      <textarea id="testo" maxlength="400" rows="4" required></textarea>
+      <button id="invia" type="submit">Pubblica la recensione</button>
+      <p id="esito" role="status">La leggerà chiunque apra il menù, chef compresa.</p>
+    </form>
+    <div id="elenco"></div>
+  </section>
+</main>
+<footer>
+  <h2>Buon 2027</h2>
+  <p>Il servizio è incluso. A sparecchiare, invece, siete invitati tutti (senza accatastare). Chi finisce prima di mezzanotte comincia bene l’anno.</p>
+</footer>
+<script src="bacheca.js"></script>
+<script>
+{
+  // Fuochi d'artificio: scoppi a raggi curvi che ricadono appena
+  let seed = 27;
+  const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647, f = n => n.toFixed(1);
+  const scoppio = ([x, y, r, n, c1, c2]) => {
+    let fuori = '', dentro = '', punte = '';
+    for (let i = 0; i < n * 2; i++) {
+      const a = (i + rnd() * .5) * Math.PI / n, lungo = i % 2 === 0, l = r * (lungo ? .88 + rnd() * .16 : .5 + rnd() * .12), q = lungo ? .3 : .16;
+      const X = x + Math.cos(a) * l, Y = y + Math.sin(a) * l + r * (lungo ? .1 : .04);
+      const d = `M${f(x + Math.cos(a) * r * q)} ${f(y + Math.sin(a) * r * q)}Q${f(x + Math.cos(a) * l * .65)} ${f(y + Math.sin(a) * l * .65)} ${f(X)} ${f(Y)}`;
+      if (lungo) fuori += d; else dentro += d;
+      punte += `<circle cx="${f(X)}" cy="${f(Y)}" r="${f(r * (lungo ? .026 : .018))}" fill="${lungo ? c1 : c2}"/>`;
+    }
+    return `<g><path d="${fuori}" stroke="${c1}" stroke-width="${f(r * .018)}"/><path d="${dentro}" stroke="${c2}" stroke-width="${f(r * .014)}"/>${punte}</g>`;
+  };
+  const O = '#f2b84b', R = '#ec5a4f', B = '#fbe6c6', S = '#a34a4a';
+  document.getElementById('fuochi').innerHTML = '<g fill="none" stroke-linecap="round">' + [
+    [-250, 70, 62, 13, S, S], [-120, 185, 74, 14, S, S], [520, 190, 70, 14, S, S], [660, 80, 78, 14, S, S],
+    [330, 236, 50, 12, S, S], [62, 222, 58, 13, R, B], [318, 78, 72, 15, R, O], [172, 128, 112, 20, O, B]
+  ].map(scoppio).join('') + '</g>';
+}
+{
+  // Menù dei bimbi: nasconde polpettone, birra, vino e liquori
+  const p = document.getElementById('bimbi');
+  p.addEventListener('click', () => {
+    const on = p.getAttribute('aria-pressed') !== 'true';
+    p.setAttribute('aria-pressed', on);
+    p.textContent = on ? 'Torna al menù di tutti' : 'Menù di Lorenzo e Paola';
+    document.getElementById('per-bimbi').hidden = !on;
+    document.querySelectorAll('[data-per=grandi]').forEach(d => { d.hidden = on; });
+  });
+}
+{
+  // Conto alla rovescia per la mezzanotte
+  const c = document.getElementById('conto'), fine = Date.parse('2027-01-01T00:00:00+01:00');
+  const n = (q, uno, tanti) => q + ' ' + (q === 1 ? uno : tanti);
+  const giro = () => {
+    const m = Math.ceil((fine - Date.now()) / 60000), g = Math.floor(m / 1440), o = Math.floor(m / 60) % 24;
+    c.textContent = m <= 0 ? 'Buon 2027 a tutti!' : 'A mezzanotte: ' + [g && n(g, 'giorno', 'giorni'), o && n(o, 'ora', 'ore'), m % 60 && n(m % 60, 'minuto', 'minuti')].filter(Boolean).join(' e ');
+    c.hidden = false;
+  };
+  giro(); setInterval(giro, 1000);
+}
+</script>
+<script>
+{
+  const $ = id => document.getElementById(id), viste = new Map();
+  const mostra = (id, r) => {
+    if (!r || typeof r.t !== 'string' || typeof r.n !== 'string' || !r.t.trim()) return;
+    viste.set(id, { n: r.n.slice(0, 30), t: r.t.slice(0, 400), s: 5, d: +r.d || 0 });
+    $('elenco').replaceChildren(...[...viste.values()].sort((a, b) => b.d - a.d).slice(0, 80).map(v => {
+      const q = document.createElement('blockquote'), b = document.createElement('b'), p = document.createElement('p'), c = document.createElement('cite');
+      b.textContent = '★'.repeat(v.s); b.setAttribute('aria-label', v.s + ' stelle'); p.textContent = v.t; c.textContent = v.n;
+      q.append(b, p, c); return q;
+    }));
+  };
+  fetch('recensioni.json').then(r => r.json()).then(o => Object.entries(o).forEach(([id, r]) => mostra(id, r))).catch(() => {});
+  const b = bacheca('capodanno2026-eeac04a10a4e4101dc', mostra);
+  // Le stelle da 1 a 4 si toccano, ma rispondono con una battuta: il voto resta 5
+  const consigli = {
+    1: 'Una stella? Ma siete impazziti? La chef è a pochi metri e ha i coltelli. Qui si rischia la vita.',
+    2: 'Due stelle? Ricordatevi chi decide le porzioni del bis.',
+    3: 'Tre stelle vanno bene per la guida Michelin. Qui siamo un po’ più esigenti.',
+    4: 'Quattro! Ci siete quasi. Quella giusta è quella accanto, a destra.',
+    5: 'Ecco. Visto che non era difficile?'
+  };
+  document.querySelectorAll('[name=voto]').forEach(i => i.addEventListener('click', e => {
+    if (i.value !== '5') e.preventDefault();
+    const c = $('consiglio'); c.textContent = consigli[i.value]; c.style.setProperty('--x', i.value * 20 - 10 + '%'); c.hidden = false;
+  }));
+  $('modulo').addEventListener('submit', async e => {
+    e.preventDefault();
+    const r = { n: $('nome').value.trim(), s: +new FormData(e.target).get('voto') || +document.querySelector('[name=voto]:checked').value, t: $('testo').value.trim(), d: Date.now() };
+    if (!r.n || !r.t) return void ($('esito').textContent = 'Servono il nome e due parole.');
+    $('invia').disabled = true; $('esito').textContent = 'Consegna in cucina…';
+    try { await b.invia(r); $('testo').value = ''; $('esito').textContent = 'Pubblicata! La chef ringrazia.'; }
+    catch { $('esito').textContent = 'Non è partita. Il testo è ancora qui: riprovate tra qualche secondo.'; }
+    $('invia').disabled = false;
+  });
+}
+</script>
+</body>
+</html>
