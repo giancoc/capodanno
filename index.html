@@ -14,7 +14,9 @@ body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.5 Spectral,Georg
 h1,h2,h3,summary{font-family:"Bodoni Moda",Didot,"Bodoni MT",Georgia,serif;font-weight:400;text-wrap:balance}
 header{min-height:100svh;display:flex;flex-direction:column;background:linear-gradient(var(--deep),var(--bg));overflow:hidden}
 header svg{display:block;width:100%;height:50svh;flex:none;overflow:visible;padding-top:12px}
-#conto{margin-top:16px;color:var(--berry)}
+#conto{margin-top:18px;font-style:italic}
+#conto b{display:flex;justify-content:center;margin-top:4px;font:400 clamp(46px,14vw,72px)/1.1 "Bodoni Moda",Didot,Georgia,serif;color:var(--berry)}
+#conto i{font-style:normal;width:.68em}#conto i.p{width:.34em}
 #per-bimbi{margin:22px auto 0;padding:14px 18px;background:var(--ink);color:#2a0d14;border-radius:4px;max-width:420px}
 button[aria-pressed=true]{background:var(--ink);color:var(--deep)}
 .title{flex:1;display:flex;flex-direction:column;justify-content:center;padding:0 24px 32px}
@@ -200,13 +202,19 @@ footer p{max-width:440px;margin:0 auto;color:var(--soft)}
 {
   // Conto alla rovescia per la mezzanotte
   const c = document.getElementById('conto'), fine = Date.parse('2027-01-01T00:00:00+01:00');
-  const n = (q, uno, tanti) => q + ' ' + (q === 1 ? uno : tanti);
+  let prima = '';
   const giro = () => {
-    const m = Math.ceil((fine - Date.now()) / 60000), g = Math.floor(m / 1440), o = Math.floor(m / 60) % 24;
-    c.textContent = m <= 0 ? 'Buon 2027 a tutti!' : 'A mezzanotte: ' + [g && n(g, 'giorno', 'giorni'), o && n(o, 'ora', 'ore'), m % 60 && n(m % 60, 'minuto', 'minuti')].filter(Boolean).join(' e ');
+    const s = Math.ceil((fine - Date.now()) / 1000), due = n => String(n).padStart(2, '0');
+    const ora = s > 0 ? [Math.floor(s / 3600), Math.floor(s / 60) % 60, s % 60].map(due).join(':') : 'Buon 2027!';
+    if (ora === prima) return;
+    prima = ora;
+    const b = document.createElement('b');
+    if (s > 0) b.append(...[...ora].map(x => { const i = document.createElement('i'); i.textContent = x; if (x === ':') i.className = 'p'; return i; }));
+    else b.textContent = ora;
+    c.replaceChildren(s > 0 ? 'al 2027 mancano' : 'È mezzanotte passata', b);
     c.hidden = false;
   };
-  giro(); setInterval(giro, 1000);
+  giro(); setInterval(giro, 200);
 }
 </script>
 <script>
